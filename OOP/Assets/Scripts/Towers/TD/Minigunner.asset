@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7178c580370b4649af7a3d06a96c100, type: 3}
+  m_Name: Minigunner
+  m_EditorClassIdentifier: 
+  isAuraTower: 0
+  auraData: {fileID: 0}
+  towerName: Minigunner
+  towerPrice: 1300
+  towerType: 0
+  towerPrefab: {fileID: 2733783374187202339, guid: 9a031c6ea11ce854393160a893d03b99, type: 3}
+  levels:
+  - damage: 1
+    range: 5
+    fireRate: 8
+    seeInvisible: 0
+    upgradeCost: 400
+    sellCost: 800
+    sprite: {fileID: 21300000, guid: c70c7ca5391bb3c45b66faaaa30de931, type: 3}
+  - damage: 1
+    range: 5
+    fireRate: 12
+    seeInvisible: 0
+    upgradeCost: 1400
+    sellCost: 1000
+    sprite: {fileID: 21300000, guid: b7b3e04c8c082194f836624bc0cde13f, type: 3}
+  - damage: 2
+    range: 7
+    fireRate: 12
+    seeInvisible: 0
+    upgradeCost: 6500
+    sellCost: 2000
+    sprite: {fileID: 21300000, guid: 1b37290dce952734ca1f8dd3f1b1ce85, type: 3}
+  - damage: 2
+    range: 7
+    fireRate: 24
+    seeInvisible: 0
+    upgradeCost: 12000
+    sellCost: 5000
+    sprite: {fileID: 21300000, guid: 81cbd3ba6fad5ad4a9dd8456c6fd9fa9, type: 3}
+  - damage: 4
+    range: 9
+    fireRate: 24
+    seeInvisible: 0
+    upgradeCost: 1500
+    sellCost: 10000
+    sprite: {fileID: 21300000, guid: 180de8c9ed55a2544af574bf13412d4f, type: 3}
+  buffLevels:
+  - attackSpeedBonusPercent: 0
+    range: 0
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 0
+    range: 0
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 0
+    range: 0
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 0
+    range: 0
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 0
+    range: 0
+    revealInvisible: 0

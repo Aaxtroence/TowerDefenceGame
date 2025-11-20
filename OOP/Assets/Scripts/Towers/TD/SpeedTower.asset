@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7178c580370b4649af7a3d06a96c100, type: 3}
+  m_Name: SpeedTower
+  m_EditorClassIdentifier: 
+  isAuraTower: 1
+  auraData: {fileID: 11400000, guid: 17053b22410ddb9468fd46fc08da0a34, type: 2}
+  towerName: Speed Tower
+  towerPrice: 500
+  towerType: 0
+  towerPrefab: {fileID: 183067545685945868, guid: 2a26a325eedc1bb4196590a04c9a0eee, type: 3}
+  levels:
+  - damage: 0
+    range: 3
+    fireRate: 0
+    seeInvisible: 0
+    upgradeCost: 500
+    sellCost: 300
+    sprite: {fileID: 21300000, guid: 44411c8de952fd945aa39cd69ffb137e, type: 3}
+  - damage: 0
+    range: 3
+    fireRate: 0
+    seeInvisible: 0
+    upgradeCost: 2000
+    sellCost: 600
+    sprite: {fileID: 21300000, guid: 15fab93498008cf41acf4c424098c4e5, type: 3}
+  - damage: 0
+    range: 3
+    fireRate: 0
+    seeInvisible: 0
+    upgradeCost: 4000
+    sellCost: 1000
+    sprite: {fileID: 21300000, guid: 9298b4b91e81ab14cb3d8835ec6f999a, type: 3}
+  - damage: 0
+    range: 3
+    fireRate: 0
+    seeInvisible: 0
+    upgradeCost: 8000
+    sellCost: 2000
+    sprite: {fileID: 21300000, guid: 9982b0d1871ad1b40be3f2becc744abf, type: 3}
+  - damage: 0
+    range: 5
+    fireRate: 0
+    seeInvisible: 0
+    upgradeCost: 16000
+    sellCost: 3000
+    sprite: {fileID: 21300000, guid: 8a3ac34967d798946a74e76cbcde0b19, type: 3}
+  buffLevels:
+  - attackSpeedBonusPercent: 125
+    range: 3
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 150
+    range: 3
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 175
+    range: 3
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 200
+    range: 3
+    revealInvisible: 0
+  - attackSpeedBonusPercent: 250
+    range: 5
+    revealInvisible: 0
